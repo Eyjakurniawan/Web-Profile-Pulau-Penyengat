@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulau Penyengat — Arsip Peradaban Melayu Riau-Lingga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating Glass Pill Navbar -->
+  <header class="nav-wrapper">
+    <nav class="nav-pill" aria-label="Navigasi Utama">
+      <a href="#beranda" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span>PENYENGAT<span class="brand-year">.1803</span></span>
+      </a>
+
+      <div class="nav-menu">
+        <a href="#kronik">Kronik</a>
+        <a href="#situs">Situs</a>
+        <a href="#tokoh">Tokoh</a>
+        <a href="#gurindam">Gurindam XII</a>
+      </div>
+
+      <a href="#kunjungan" class="nav-cta">Panduan Ziarah</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =====================================================
+         SECTION 1: FULL-SCREEN HERO SHOWCASE (100VH)
+    ====================================================== -->
+    <section id="beranda" class="hero">
+      <!-- Watermark Tipografi Raksasa di Latar -->
+      <div class="hero-watermark" aria-hidden="true">
+        <span class="jawi-bg">ڤولاو ڤڽڠت</span>
+        <span class="latin-bg">INDERASAKTI</span>
+      </div>
+
+      <!-- Konten Utama Terpusat Vertikal -->
+      <div class="container hero-main">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="pill-badge">
+              <span class="pill-tag">CAGAR BUDAYA NASIONAL</span>
+              <span>Tanjungpinang, Kepulauan Riau</span>
+            </div>
+
+            <h1>
+              Mercusuar Intelektual &amp; Warisan
+              <span class="text-highlight">Kesultanan Riau-Lingga</span>
+            </h1>
+
+            <p class="hero-lead">
+              Diserahkan sebagai mas kawin pernikahan Sultan Mahmud Syah III kepada Engku Putri Raja Hamidah pada 1803, Pulau Penyengat tumbuh menjadi pusat pemerintahan kerajaan, arsitektur ikonik, dan lahirnya bahasa Melayu Tinggi.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#kronik" class="btn-primary">Telusuri Kronik Sejarah</a>
+              <a href="#situs" class="btn-secondary">Lihat Situs Cagar</a>
+            </div>
+
+            <div class="hero-metrics">
+              <div class="metric">
+                <span class="metric-value">1803</span>
+                <span class="metric-label">Tahun Mas Kawin</span>
+              </div>
+              <div class="metric-divider"></div>
+              <div class="metric">
+                <span class="metric-value">13 Kubah</span>
+                <span class="metric-label">Masjid Putih Telur</span>
+              </div>
+              <div class="metric-divider"></div>
+              <div class="metric">
+                <span class="metric-value">1847</span>
+                <span class="metric-label">Gurindam Dua Belas</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bingkai Lengkungan Kubah dengan Slider Otomatis -->
+          <div class="hero-showcase" id="heroCarousel">
+            <div class="arch-frame">
+              <div class="hero-slider-viewport">
+                <div class="hero-slider-track" id="heroTrack">
+                  <!-- Slide 1 -->
+                  <div
+                    class="hero-slide"
+                    data-title="Masjid Raya Sultan Riau"
+                    data-desc="Direkatkan dengan campuran putih telur &amp; kapur (1832)"
+                  >
+                    <div class="img-slot slot-arch">
+                      <!-- <img src="img/hero-masjid.jpg" alt="Masjid Raya Sultan Riau Pulau Penyengat" /> -->
+                      <div class="slot-placeholder">
+                        <span class="slot-icon" aria-hidden="true">🖼</span>
+                        <strong>Slot Foto Hero 01</strong>
+                        <span>img/hero-masjid.jpg (4:5)</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 2 -->
+                  <div
+                    class="hero-slide"
+                    data-title="Kompleks Istana Kantor"
+                    data-desc="Pusat administrasi Yang Dipertuan Muda Riau (1844)"
+                  >
+                    <div class="img-slot slot-arch">
+                      <!-- <img src="img/hero-istana.jpg" alt="Istana Kantor Pulau Penyengat" /> -->
+                      <div class="slot-placeholder">
+                        <span class="slot-icon" aria-hidden="true">🖼</span>
+                        <strong>Slot Foto Hero 02</strong>
+                        <span>img/hero-istana.jpg (4:5)</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 3 -->
+                  <div
+                    class="hero-slide"
+                    data-title="Dermaga &amp; Gerbang Penyengat"
+                    data-desc="Pintu masuk bersejarah dari perairan Selat Riau"
+                  >
+                    <div class="img-slot slot-arch">
+                      <!-- <img src="img/hero-dermaga.jpg" alt="Dermaga Pulau Penyengat" /> -->
+                      <div class="slot-placeholder">
+                        <span class="slot-icon" aria-hidden="true">🖼</span>
+                        <strong>Slot Foto Hero 03</strong>
+                        <span>img/hero-dermaga.jpg (4:5)</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Glass Caption + Kontrol Slider -->
+            <div class="floating-note">
+              <span class="note-dot"></span>
+              <div class="note-text">
+                <strong id="heroCaptionTitle">Masjid Raya Sultan Riau</strong>
+                <p id="heroCaptionDesc">Direkatkan dengan campuran putih telur &amp; kapur (1832)</p>
+              </div>
+              <div class="slider-dots" id="heroDots" aria-label="Pilih Slide Hero">
+                <button type="button" class="dot active" data-slide="0" aria-label="Slide 1"></button>
+                <button type="button" class="dot" data-slide="1" aria-label="Slide 2"></button>
+                <button type="button" class="dot" data-slide="2" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bilah Penunjuk Bawah Full-Screen -->
+      <div class="container hero-bottom-bar">
+        <span class="hero-coord">0°55'45"N 104°25'14"E • SELAT RIAU</span>
+        <a href="#kronik" class="scroll-cue">
+          <span>Gulir untuk Menjelajah</span>
+          <span class="scroll-arrow" aria-hidden="true">↓</span>
+        </a>
+        <span class="hero-edition">ARSIP SEJARAH 1803–1911</span>
+      </div>
+    </section>
+
+    <div class="pucuk-rebung-divider" aria-hidden="true"></div>
+
+    <!-- =====================================================
+         SECTION 2: KRONIK EMPAT BABAK SEJARAH
+    ====================================================== -->
+    <section id="kronik" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">01 / LINIMASA PERADABAN</span>
+          <h2>Empat Babak Sejarah Pulau Penyengat</h2>
+          <p>
+            Dari pulau persinggahan pelaut hingga menjadi pusat diplomasi, agama, dan percetakan modern di kawasan Selat Malaka.
+          </p>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-card">
+            <div class="img-slot slot-landscape">
+              <!-- <img src="img/kronik-1782.jpg" alt="Benteng Perang Riau 1782" /> -->
+              <div class="slot-placeholder">
+                <strong>Foto Babak I (16:9)</strong>
+                <span>img/kronik-1782.jpg</span>
+              </div>
+            </div>
+            <span class="timeline-year">1782 – 1784</span>
+            <h3>Benteng Pertahanan Perang Riau</h3>
+            <p>
+              Pada masa Yang Dipertuan Muda IV Raja Haji Fisabilillah, bukit-bukit strategis di Pulau Penyengat diperkuat dengan kubu pertahanan dan meriam untuk menghadang blokade armada VOC.
+            </p>
+          </article>
+
+          <article class="timeline-card">
+            <div class="img-slot slot-landscape">
+              <!-- <img src="img/kronik-1803.jpg" alt="Mas Kawin Pulau Penyengat 1803" /> -->
+              <div class="slot-placeholder">
+                <strong>Foto Babak II (16:9)</strong>
+                <span>img/kronik-1803.jpg</span>
+              </div>
+            </div>
+            <span class="timeline-year">1803</span>
+            <h3>Mas Kawin &amp; Pusat Regalia</h3>
+            <p>
+              Sultan Mahmud Syah III menyerahkan Pulau Penyengat Inderasakti sebagai mas kawin kepada Engku Putri Raja Hamidah, menjadikannya tempat penyimpanan regalia kerajaan Melayu.
+            </p>
+          </article>
+
+          <article class="timeline-card">
+            <div class="img-slot slot-landscape">
+              <!-- <img src="img/kronik-1824.jpg" alt="Kedudukan Yang Dipertuan Muda" /> -->
+              <div class="slot-placeholder">
+                <strong>Foto Babak III (16:9)</strong>
+                <span>img/kronik-1824.jpg</span>
+              </div>
+            </div>
+            <span class="timeline-year">1824 – 1857</span>
+            <h3>Kedudukan Yang Dipertuan Muda</h3>
+            <p>
+              Pasca-Traktat London 1824, Penyengat berkembang menjadi pusat pemerintahan efektif Yang Dipertuan Muda Riau sekaligus mercusuar keilmuan Islam dan bahasa Melayu Tinggi.
+            </p>
+          </article>
+
+          <article class="timeline-card">
+            <div class="img-slot slot-landscape">
+              <!-- <img src="img/kronik-1892.jpg" alt="Rusydiyah Klab Penyengat" /> -->
+              <div class="slot-placeholder">
+                <strong>Foto Babak IV (16:9)</strong>
+                <span>img/kronik-1892.jpg</span>
+              </div>
+            </div>
+            <span class="timeline-year">1892 – 1911</span>
+            <h3>Rusydiyah Klab &amp; Akhir Kesultanan</h3>
+            <p>
+              Cendekiawan Penyengat mendirikan perkumpulan literasi dan percetakan modern sebelum pemerintah kolonial Belanda mengambil alih administrasi kesultanan pada tahun 1911.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="pucuk-rebung-divider" aria-hidden="true"></div>
+
+    <!-- =====================================================
+         SECTION 3: BENTO GRID SITUS CAGAR BUDAYA
+    ====================================================== -->
+    <section id="situs" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">02 / TOPOGRAFI WARISAN</span>
+          <h2>Jejak Arsitektur &amp; Kompleks Kerajaan</h2>
+          <p>
+            Sebaran situs cagar budaya yang masih terawat di atas pulau seluas ±2,5 kilometer persegi ini.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-7">
+            <div>
+              <div class="card-top">
+                <span class="card-tag">1844 • SITUS KERAJAAN</span>
+                <span class="card-index">01</span>
+              </div>
+              <div class="img-slot slot-bento-wide">
+                <!-- <img src="img/situs-engku-putri.jpg" alt="Kompleks Makam Engku Putri Raja Hamidah" /> -->
+                <div class="slot-placeholder">
+                  <strong>Slot Foto Situs 01 (16:9)</strong>
+                  <span>img/situs-engku-putri.jpg</span>
+                </div>
+              </div>
+              <h3>Kompleks Makam Engku Putri Raja Hamidah</h3>
+              <p>
+                Peristirahatan terakhir permaisuri Sultan Mahmud Syah III yang memegang amanah regalia kerajaan. Di dalam kompleks berpagar tembok ini juga dimakamkan Raja Ali Haji beserta kerabat dekat istana Penyengat.
+              </p>
+            </div>
+            <div class="card-footer-meta">
+              <span>Zona: Tengah Pulau</span>
+              <span>Status: Cagar Budaya Peringkat Nasional</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-featured span-5">
+            <div>
+              <div class="card-top">
+                <span class="card-tag tag-gold">1832 • IKON UTAMA</span>
+                <span class="card-index">02</span>
+              </div>
+              <div class="img-slot slot-bento-wide slot-dark">
+                <!-- <img src="img/situs-masjid.jpg" alt="Masjid Raya Sultan Riau" /> -->
+                <div class="slot-placeholder">
+                  <strong>Slot Foto Situs 02 (16:9)</strong>
+                  <span>img/situs-masjid.jpg</span>
+                </div>
+              </div>
+              <h3>Masjid Raya Sultan Riau</h3>
+              <p>
+                Diprakarsai Yang Dipertuan Muda VII Raja Abdurrahman dengan perekat alami campuran putih telur dan kapur. Memiliki 13 kubah serta 4 menara yang melambangkan 17 rakaat salat wajib.
+              </p>
+            </div>
+            <div class="card-footer-meta">
+              <span>Koleksi: Mushaf Al-Qur'an Tulis Tangan 1867</span>
+            </div>
+          </article>
+
+          <article class="bento-card span-4">
+            <div>
+              <div class="card-top">
+                <span class="card-tag">1782 • PERTAHANAN</span>
+                <span class="card-index">03</span>
+              </div>
+              <div class="img-slot slot-bento-sm">
+                <!-- <img src="img/situs-bukit-kursi.jpg" alt="Benteng Bukit Kursi" /> -->
+                <div class="slot-placeholder">
+                  <strong>Slot Foto 03 (4:3)</strong>
+                  <span>img/situs-bukit-kursi.jpg</span>
+                </div>
+              </div>
+              <h3>Benteng Bukit Kursi</h3>
+              <p>
+                Parit pertahanan dan deretan meriam kuno di puncak bukit yang menghadap langsung ke jalur pelayaran Selat Riau dan Pelabuhan Tanjungpinang.
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card span-4">
+            <div>
+              <div class="card-top">
+                <span class="card-tag">1844 • ADMINISTRASI</span>
+                <span class="card-index">04</span>
+              </div>
+              <div class="img-slot slot-bento-sm">
+                <!-- <img src="img/situs-istana-kantor.jpg" alt="Istana Kantor Pulau Penyengat" /> -->
+                <div class="slot-placeholder">
+                  <strong>Slot Foto 04 (4:3)</strong>
+                  <span>img/situs-istana-kantor.jpg</span>
+                </div>
+              </div>
+              <h3>Istana Kantor</h3>
+              <p>
+                Kediaman sekaligus kantor resmi Yang Dipertuan Muda Raja Ali yang memadukan tata ruang adat Melayu dengan kolom simetris bergaya Eropa klasik.
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card span-4">
+            <div>
+              <div class="card-top">
+                <span class="card-tag">1880 • ADAT &amp; PERADILAN</span>
+                <span class="card-index">05</span>
+              </div>
+              <div class="img-slot slot-bento-sm">
+                <!-- <img src="img/situs-balai-adat.jpg" alt="Balai Adat Pulau Penyengat" /> -->
+                <div class="slot-placeholder">
+                  <strong>Slot Foto 05 (4:3)</strong>
+                  <span>img/situs-balai-adat.jpg</span>
+                </div>
+              </div>
+              <h3>Balai Adat &amp; Gedung Tabib</h3>
+              <p>
+                Bangunan rumah panggung kayu khas Melayu untuk musyawarah kerajaan serta bekas pusat pengobatan tradisional tabib istana di masa kesultanan.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="pucuk-rebung-divider" aria-hidden="true"></div>
+
+    <!-- =====================================================
+         SECTION 4: TOKOH & CENDEKIAWAN PENYENGAT
+    ====================================================== -->
+    <section id="tokoh" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">03 / FIGUR SENTRAL</span>
+          <h2>Tokoh &amp; Cendekiawan Riau-Lingga</h2>
+          <p>
+            Para pemimpin, panglima, dan pujangga yang membentuk identitas intelektual dan maritim Pulau Penyengat.
+          </p>
+        </div>
+
+        <div class="figures-grid">
+          <article class="figure-card">
+            <div class="img-slot slot-portrait">
+              <!-- <img src="img/tokoh-engku-putri.jpg" alt="Ilustrasi Engku Putri Raja Hamidah" /> -->
+              <div class="slot-placeholder">
+                <strong>Foto / Ilustrasi (1:1)</strong>
+                <span>img/tokoh-engku-putri.jpg</span>
+              </div>
+            </div>
+            <span class="figure-role">Permaisuri &amp; Pemegang Regalia</span>
+            <h3>Engku Putri Raja Hamidah</h3>
+            <p>
+              Tokoh perempuan sentral dalam legitimasi politik Kesultanan Riau-Lingga yang menjaga keutuhan adat istiadat dan alat kebesaran kerajaan di Pulau Penyengat.
+            </p>
+          </article>
+
+          <article class="figure-card">
+            <div class="img-slot slot-portrait">
+              <!-- <img src="img/tokoh-raja-haji.jpg" alt="Ilustrasi Raja Haji Fisabilillah" /> -->
+              <div class="slot-placeholder">
+                <strong>Foto / Ilustrasi (1:1)</strong>
+                <span>img/tokoh-raja-haji.jpg</span>
+              </div>
+            </div>
+            <span class="figure-role">Pahlawan Nasional • Wafat 1784</span>
+            <h3>Raja Haji Fisabilillah</h3>
+            <p>
+              Yang Dipertuan Muda Riau IV yang memimpin pertahanan maritim dari Pulau Penyengat dan gugur di Teluk Ketapang, Melaka, mempertahankan kedaulatan perairan Riau.
+            </p>
+          </article>
+
+          <article class="figure-card">
+            <div class="img-slot slot-portrait">
+              <!-- <img src="img/tokoh-raja-ali-haji.jpg" alt="Potret Raja Ali Haji" /> -->
+              <div class="slot-placeholder">
+                <strong>Foto / Ilustrasi (1:1)</strong>
+                <span>img/tokoh-raja-ali-haji.jpg</span>
+              </div>
+            </div>
+            <span class="figure-role">Pahlawan Nasional &amp; Pujangga</span>
+            <h3>Raja Ali Haji</h3>
+            <p>
+              Ulama, sejarawan penyusun <em>Tuhfat al-Nafis</em>, serta peletak dasar tata bahasa Melayu baku melalui <em>Bustan al-Katibin</em> dan <em>Kitab Pengetahuan Bahasa</em>.
+            </p>
+          </article>
+
+          <article class="figure-card">
+            <div class="img-slot slot-portrait">
+              <!-- <img src="img/tokoh-raja-ali-kelana.jpg" alt="Potret Raja Ali Kelana" /> -->
+              <div class="slot-placeholder">
+                <strong>Foto / Ilustrasi (1:1)</strong>
+                <span>img/tokoh-raja-ali-kelana.jpg</span>
+              </div>
+            </div>
+            <span class="figure-role">Cendekiawan &amp; Diplomat</span>
+            <h3>Raja Ali Kelana</h3>
+            <p>
+              Penggerak utama perkumpulan literasi <em>Rusydiyah Klab</em> dan percetakan modern Penyengat yang menjalin korespondensi intelektual hingga ke Timur Tengah.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="pucuk-rebung-divider" aria-hidden="true"></div>
+
+    <!-- =====================================================
+         SECTION 5: RUANG SASTRA GURINDAM DUA BELAS
+    ====================================================== -->
+    <section id="gurindam" class="section section-tinted">
+      <div class="container">
+        <div class="gurindam-layout">
+          <div class="gurindam-intro">
+            <span class="eyebrow">04 / KHAZANAH INTELEKTUAL</span>
+            <h2>Gurindam Dua Belas (1847)</h2>
+            <p>
+              Digubah oleh <strong>Raja Ali Haji</strong> di Pulau Penyengat pada usia 38 tahun. Karya ini merumuskan etika kepemimpinan, pengendalian diri, dan budi bahasa Melayu.
+            </p>
+
+            <div class="img-slot slot-manuscript">
+              <!-- <img src="img/manuskrip-gurindam.jpg" alt="Manuskrip dan Ukiran Gurindam Dua Belas" /> -->
+              <div class="slot-placeholder">
+                <strong>Slot Foto Manuskrip / Prasasti (16:10)</strong>
+                <span>img/manuskrip-gurindam.jpg</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gurindam-interactive">
+            <input type="radio" name="pasal-tab" id="tab-1" class="tab-radio" checked />
+            <input type="radio" name="pasal-tab" id="tab-3" class="tab-radio" />
+            <input type="radio" name="pasal-tab" id="tab-5" class="tab-radio" />
+            <input type="radio" name="pasal-tab" id="tab-12" class="tab-radio" />
+
+            <div class="tab-labels" role="tablist" aria-label="Pilih Pasal Gurindam">
+              <label for="tab-1" class="tab-label">Pasal I</label>
+              <label for="tab-3" class="tab-label">Pasal III</label>
+              <label for="tab-5" class="tab-label">Pasal V</label>
+              <label for="tab-12" class="tab-label">Pasal XII</label>
+            </div>
+
+            <div class="verse-panels">
+              <blockquote class="verse-card" id="panel-1">
+                <span class="verse-pasal">PASAL PERTAMA • HAKIKAT AGAMA &amp; DIRI</span>
+                <p>
+                  Barang siapa tiada memegang agama,<br />
+                  Sekali-kali tiada boleh dibilangkan nama.<br /><br />
+                  Barang siapa mengenal yang empat,<br />
+                  Maka ia itulah orang yang ma'rifat.
+                </p>
+                <footer>Fondasi utama setiap pemimpin adalah integritas spiritual dan kesadaran tujuan hidup.</footer>
+              </blockquote>
+
+              <blockquote class="verse-card" id="panel-3">
+                <span class="verse-pasal">PASAL KETIGA • PENGENDALIAN PANCAINDRA</span>
+                <p>
+                  Apabila terpelihara mata,<br />
+                  Sedikitlah cita-cita.<br /><br />
+                  Apabila terpelihara kuping,<br />
+                  Khabar yang jahat tiadalah damping.
+                </p>
+                <footer>Kebijaksanaan bermula dari menyaring setiap hal yang dilihat dan didengar.</footer>
+              </blockquote>
+
+              <blockquote class="verse-card" id="panel-5">
+                <span class="verse-pasal">PASAL KELIMA • BUDI &amp; BAHASA</span>
+                <p>
+                  Jika hendak mengenal orang berbangsa,<br />
+                  Lihat kepada budi dan bahasa.<br /><br />
+                  Jika hendak mengenal orang yang berbahagia,<br />
+                  Sangat memeliharakan yang sia-sia.
+                </p>
+                <footer>Kemuliaan seseorang diukur dari santun tutur katanya serta menjauhi perbuatan sia-sia.</footer>
+              </blockquote>
+
+              <blockquote class="verse-card" id="panel-12">
+                <span class="verse-pasal">PASAL KEDUA BELAS • KEADILAN PEMIMPIN</span>
+                <p>
+                  Raja mufakat dengan menteri,<br />
+                  Seperti kebun berpagarkan duri.<br /><br />
+                  Betul hati kepada raja,<br />
+                  Tanda jadi sebarang kerja.
+                </p>
+                <footer>Harmoni antara pemimpin dan penasihat yang jujur menjadi benteng kekuatan negeri.</footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pucuk-rebung-divider" aria-hidden="true"></div>
+
+    <!-- =====================================================
+         SECTION 6: PANDUAN ZIARAH & ETIKA KUNJUNGAN
+    ====================================================== -->
+    <section id="kunjungan" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">05 / INFORMASI LAPANGAN</span>
+          <h2>Panduan Akses &amp; Adab Kawasan Cagar</h2>
+          <p>
+            Informasi praktis bagi peziarah, peneliti, maupun wisatawan yang berkunjung dari Kota Tanjungpinang.
+          </p>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-card">
+            <div class="img-slot slot-visit">
+              <!-- <img src="img/kunjungan-pompong.jpg" alt="Perahu Pompong ke Pulau Penyengat" /> -->
+              <div class="slot-placeholder">
+                <strong>Slot Foto Pompong (16:10)</strong>
+                <span>img/kunjungan-pompong.jpg</span>
+              </div>
+            </div>
+            <span class="visit-step">01 • AKSES LAUT</span>
+            <h3>Penyeberangan Pompong</h3>
+            <p>
+              Bertolak dari Pelabuhan Penyengat (Jalan Pos, Tanjungpinang) menggunakan perahu motor kayu tradisional (<em>pompong</em>) dengan waktu tempuh sekitar 10–15 menit melintasi Selat Riau.
+            </p>
+          </div>
+
+          <div class="visit-card">
+            <div class="img-slot slot-visit">
+              <!-- <img src="img/kunjungan-becak.jpg" alt="Becak Motor Wisata Pulau Penyengat" /> -->
+              <div class="slot-placeholder">
+                <strong>Slot Foto Jelajah Pulau (16:10)</strong>
+                <span>img/kunjungan-becak.jpg</span>
+              </div>
+            </div>
+            <span class="visit-step">02 • TRANSPORTASI LOKAL</span>
+            <h3>Jelajah Jalan Kaki &amp; Becak Motor</h3>
+            <p>
+              Seluruh situs utama terhubung jalan setapak paving yang teduh. Pengunjung dapat menyusuri pulau dengan berjalan kaki atau menggunakan layanan becak motor warga setempat.
+            </p>
+          </div>
+
+          <div class="visit-card">
+            <div class="img-slot slot-visit">
+              <!-- <img src="img/kunjungan-adab.jpg" alt="Suasana Pelataran Masjid Penyengat" /> -->
+              <div class="slot-placeholder">
+                <strong>Slot Foto Kawasan (16:10)</strong>
+                <span>img/kunjungan-adab.jpg</span>
+              </div>
+            </div>
+            <span class="visit-step">03 • ADAB KAWASAN</span>
+            <h3>Etika Situs Ibadah &amp; Makam</h3>
+            <p>
+              Kenakan pakaian sopan dan tertutup saat memasuki kawasan Masjid Raya Sultan Riau serta kompleks makam kerajaan, serta jaga kebersihan dan ketenangan lingkungan cagar budaya.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Editorial Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">PULAU PENYENGAT INDERASAKTI</div>
+        <p class="footer-desc">
+          Dokumentasi digital sejarah dan arsitektur Kesultanan Riau-Lingga • Kota Tanjungpinang, Provinsi Kepulauan Riau.
+        </p>
+      </div>
+      <div class="footer-meta">
+        <span>0°55'45"N 104°25'14"E</span>
+        <span>•</span>
+        <span>Arsip Sejarah Lokal</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
