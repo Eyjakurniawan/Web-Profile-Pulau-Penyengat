@@ -25,32 +25,6 @@
   --shadow-subtle: 0 12px 32px rgba(20, 54, 43, 0.05);
 }
 
-/* Background Gambar Hero */
-#beranda.hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-
-    background-image: url("gambar/gambar masjid.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    opacity: 0.12;
-    z-index: 0;
-    pointer-events: none;
-}
-
-.hero-main {
-    position: relative;
-    z-index: 1;
-}
-
-.hero-bottom-bar {
-    position: relative;
-    z-index: 1;
-}
-
 /* =========================================================
    2. RESET & BASE STYLES
 ========================================================= */
@@ -213,6 +187,8 @@ h3 {
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-pill);
   box-shadow: 0 8px 24px rgba(20, 54, 43, 0.06);
+
+  margin-bottom: 20px;
 }
 
 .nav-brand {
@@ -275,14 +251,35 @@ h3 {
 ========================================================= */
 .hero {
   position: relative;
-  min-height: 100vh;
-  min-height: 100dvh;
+  /*min-height: 100vh;
+  min-height: 100dvh; */
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   padding: 80px 0 28px;
   background-image: radial-gradient(rgba(20, 54, 43, 0.14) 1px, transparent 1px);
   background-size: 24px 24px;
+}
+
+/* Background Gambar Hero */
+#beranda.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("gambar/gambar masjid.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    opacity: 0.12;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.hero-bottom-bar {
+    position: relative;
+    z-index: 1;
 }
 
 .hero-watermark {
