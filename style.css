@@ -1,5 +1,5 @@
 /* =========================================================
-   1. VARIABEL TEMA CERAH (YUNOME-INSPIRED LIGHT EDITORIAL)
+1. VARIABEL TEMA CERAH (YUNOME-INSPIRED LIGHT EDITORIAL)
 ========================================================= */
 :root {
   --bg-canvas: #f8f7f4;
@@ -26,7 +26,7 @@
 }
 
 /* =========================================================
-   2. RESET & BASE STYLES
+2. RESET & BASE STYLES
 ========================================================= */
 *,
 *::before,
@@ -63,7 +63,7 @@ h3 {
 }
 
 /* =========================================================
-   3. KOMPONEN KOTAK PENAMPUNG GAMBAR (.img-slot)
+3. KOMPONEN KOTAK PENAMPUNG GAMBAR (.img-slot)
 ========================================================= */
 .img-slot {
   position: relative;
@@ -162,7 +162,7 @@ h3 {
 }
 
 /* =========================================================
-   4. FLOATING GLASS PILL NAVBAR
+4. FLOATING GLASS PILL NAVBAR
 ========================================================= */
 .nav-wrapper {
   position: fixed;
@@ -187,8 +187,6 @@ h3 {
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-pill);
   box-shadow: 0 8px 24px rgba(20, 54, 43, 0.06);
-
-  margin-bottom: 20px;
 }
 
 .nav-brand {
@@ -247,39 +245,32 @@ h3 {
 }
 
 /* =========================================================
-   5. SECTION 1: FULL-SCREEN HERO SHOWCASE (100VH)
+5. SECTION 1: FULL-SCREEN HERO SHOWCASE (100VH)
 ========================================================= */
 .hero {
   position: relative;
-  /*min-height: 100vh;
-  min-height: 100dvh; */
+  min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 80px 0 28px;
+  padding: 116px 0 28px;
   background-image: radial-gradient(rgba(20, 54, 43, 0.14) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
 /* Background Gambar Hero */
 #beranda.hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-
-    background-image: url("gambar/gambar masjid.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    opacity: 0.12;
-    z-index: 0;
-    pointer-events: none;
-}
-
-.hero-bottom-bar {
-    position: relative;
-    z-index: 1;
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("gambar/gambar masjid.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.12;
+  z-index: 0;
+  pointer-events: none;
 }
 
 .hero-watermark {
@@ -316,7 +307,7 @@ h3 {
 .hero-main {
   position: relative;
   z-index: 1;
-  margin: auto 0;
+  margin: auto;
   padding: 12px 0 24px;
 }
 
@@ -579,7 +570,7 @@ h3 {
 }
 
 /* =========================================================
-   6. PEMISAH MINIMALIS MOTIF PUCUK REBUNG & HEADER UMUM
+6. PEMISAH MINIMALIS MOTIF PUCUK REBUNG & HEADER UMUM
 ========================================================= */
 .pucuk-rebung-divider {
   width: 100%;
@@ -618,7 +609,7 @@ h3 {
 }
 
 /* =========================================================
-   7. SECTION 2: KRONIK EMPAT BABAK SEJARAH
+7. SECTION 2: KRONIK EMPAT BABAK SEJARAH
 ========================================================= */
 .timeline-grid {
   display: grid;
@@ -663,7 +654,7 @@ h3 {
 }
 
 /* =========================================================
-   8. SECTION 3: BENTO GRID SITUS CAGAR BUDAYA
+8. SECTION 3: BENTO GRID SITUS CAGAR BUDAYA
 ========================================================= */
 .bento-grid {
   display: grid;
@@ -764,7 +755,7 @@ h3 {
 }
 
 /* =========================================================
-   9. SECTION 4: TOKOH & CENDEKIAWAN
+9. SECTION 4: TOKOH & CENDEKIAWAN
 ========================================================= */
 .figures-grid {
   display: grid;
@@ -803,7 +794,7 @@ h3 {
 }
 
 /* =========================================================
-   10. SECTION 5: RUANG SASTRA GURINDAM DUA BELAS (CSS TABS)
+10. SECTION 5: RUANG SASTRA GURINDAM DUA BELAS (CSS TABS)
 ========================================================= */
 .gurindam-layout {
   display: grid;
@@ -909,7 +900,7 @@ h3 {
 }
 
 /* =========================================================
-   11. SECTION 6: PANDUAN ZIARAH & ETIKA KUNJUNGAN
+11. SECTION 6: PANDUAN ZIARAH & ETIKA KUNJUNGAN
 ========================================================= */
 .visit-grid {
   display: grid;
@@ -943,7 +934,7 @@ h3 {
 }
 
 /* =========================================================
-   12. FOOTER & RESPONSIVE BREAKPOINTS
+12. FOOTER & RESPONSIVE BREAKPOINTS
 ========================================================= */
 .footer {
   padding: 44px 0;
@@ -983,7 +974,7 @@ h3 {
 @media (max-width: 960px) {
   .hero {
     min-height: auto;
-    padding: 124px 0 44px;
+    padding: 116px 0 44px;
   }
 
   .hero-grid,
@@ -1022,7 +1013,7 @@ h3 {
   }
 
   .hero {
-    padding-top: 108px;
+    padding-top: 104px;
   }
 
   .hero-coord,
