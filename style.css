@@ -166,7 +166,7 @@ h3 {
 ========================================================= */
 .nav-wrapper {
   position: fixed;
-  top: 20px;
+  top: 10px;
   left: 0;
   right: 0;
   z-index: 100;
@@ -180,7 +180,7 @@ h3 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 14px 10px 22px;
+  padding: 5px 14px 10px 22px;
   background: var(--bg-glass);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -249,15 +249,24 @@ h3 {
 ========================================================= */
 .hero {
   position: relative;
+<<<<<<< HEAD
   min-height: 100vh;
   min-height: 100dvh;
+=======
+>>>>>>> eec6a16 (menambahkan padding pada hero dan menghapus title hero pada header)
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   padding: 116px 0 28px;
   background-image: radial-gradient(rgba(20, 54, 43, 0.14) 1px, transparent 1px);
   background-size: 24px 24px;
+  padding-left: 24px;
 }
+
+/*#beranda.hero{
+  min-height: 100vh;
+  min-height: 100dvh;
+}*/
 
 /* Background Gambar Hero */
 #beranda.hero::before {
