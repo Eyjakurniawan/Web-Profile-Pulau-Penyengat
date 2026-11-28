@@ -95,6 +95,7 @@ h3 {
   align-items: center;
   gap: 4px;
   color: var(--emerald-soft);
+  
 }
 
 .slot-icon {
@@ -249,11 +250,9 @@ h3 {
 ========================================================= */
 .hero {
   position: relative;
-<<<<<<< HEAD
   min-height: 100vh;
   min-height: 100dvh;
-=======
->>>>>>> eec6a16 (menambahkan padding pada hero dan menghapus title hero pada header)
+
   display: flex;
   flex-direction: column;
   justify-content: space-between;
